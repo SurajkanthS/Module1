@@ -13,14 +13,17 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 Add Code Here
-``
+```
 a=int(input())
 b=int(input())
 x=complex(a,b)
 print(x)
 print(float(x.real))
 print(float(x.imag))
-``
+```
 ## Output
+<img width="117" height="160" alt="image" src="https://github.com/user-attachments/assets/4e1c8b8b-b7a4-4a8c-9cbc-acf92c7b5988" />
+
 
 ## Result
+Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
